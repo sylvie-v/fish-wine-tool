@@ -1,5 +1,4 @@
 # fish-wine-tool
-# fish-wine-tool
 
 Entirely useless Fish CLI tool that only works if you organize your `.exe` files the way I do and saves about 4 seconds. It explains how to use it when run, and isn't that confusing.
 
