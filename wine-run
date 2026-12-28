@@ -1,5 +1,7 @@
 #!/usr/bin/fish
-cd ~/exes
+# Change ~/exes to wherever you keep your '.exe' files.
+set exe_dir ~/exes
+cd $exe_dir
 set exe_files (ls | grep "\.exe")
 set exe_files (string replace -r "\.exe" '' $exe_files)
 while true
@@ -8,7 +10,6 @@ while true
 	set choice (string trim $choice)
 	if test "$choice" = "QUIT"
 		echo "QUITTING"
-		cd ~
 		exit
 	else if not contains -- "$choice" $exe_files
 		echo "FILE NOT FOUND"
