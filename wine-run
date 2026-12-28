@@ -1,7 +1,7 @@
 #!/usr/bin/fish
 cd ~/exes
-set exe_files (ls | grep -i "\.exe")
-set exe_files (string replace -ri "\.exe" '' $exe_files)
+set exe_files (ls | grep "\.exe")
+set exe_files (string replace -r "\.exe" '' $exe_files)
 while true
 	echo "EXE FILES IN FOLDER: $exe_files"
 	read -P "ENTER FILE TO RUN. ENTER \"QUIT\" TO QUIT: " choice
@@ -18,4 +18,3 @@ while true
 		continue
 	end
 end
-cd ~
