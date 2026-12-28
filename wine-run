@@ -1,0 +1,21 @@
+#!/usr/bin/fish
+cd ~/exes
+set exe_files (ls | grep -i "\.exe")
+set exe_files (string replace -ri "\.exe" '' $exe_files)
+while true
+	echo "EXE FILES IN FOLDER: $exe_files"
+	read -P "ENTER FILE TO RUN. ENTER \"QUIT\" TO QUIT: " choice
+	set choice (string trim $choice)
+	if test "$choice" = "QUIT"
+		echo "QUITTING"
+		cd ~
+		exit
+	else if not contains -- "$choice" $exe_files
+		echo "FILE NOT FOUND"
+		continue
+	else
+		wine "$choice".exe &
+		continue
+	end
+end
+cd ~
