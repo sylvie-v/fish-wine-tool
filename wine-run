@@ -2,6 +2,9 @@
 # Change ~/exes to wherever you keep your '.exe' files.
 set exe_dir ~/exes
 cd $exe_dir
+if not path is $exe_dir
+	echo "DIRECTORY NOT FOUND. PLEASE MAKE A DIRECTORY TO STORE YOUR .EXE FILES IN AND ADD IT TO THIS SCRIPT. 
+	DEFAULT IS ~/exes, BUT THIS SCRIPT WILL NOT MAKE IT FOR YOU."
 set exe_files (ls | grep "\.exe")
 set exe_files (string replace -r "\.exe" '' $exe_files)
 while true
