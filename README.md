@@ -1,6 +1,6 @@
 # fish-wine-tool
 
-Entirely useless Fish CLI tool that only works if you organize your `.exe` files the way I do and saves about 4 seconds. It explains how to use it when run, and isn't that confusing.
+Entirely useless Fish CLI tool that only works if you organize your `.exe` files the way I do and saves about 4 seconds. It explains how to use it when run, and isn't that confusing. If anyone asks for a bash version, I'll make it. 
 
 ## Prerequisites
 * [fish](https://fishshell.com/) (friendly interactive shell)
